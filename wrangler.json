@@ -14,35 +14,35 @@
   },
   "routes": [
     {
-      "pattern": "poe2.page/poe2_leveling_guide.html",
+      "pattern": "poe2.page/poe2_leveling_guide.html*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/poe2_act1_guide.html",
+      "pattern": "poe2.page/poe2_act1_guide.html*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/poe2_act2_guide.html",
+      "pattern": "poe2.page/poe2_act2_guide.html*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/poe2_act3_guide.html",
+      "pattern": "poe2.page/poe2_act3_guide.html*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/poe2_act4_guide.html",
+      "pattern": "poe2.page/poe2_act4_guide.html*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/poe2_interludes_guide.html",
+      "pattern": "poe2.page/poe2_interludes_guide.html*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/poe2_endgame_guide.html",
+      "pattern": "poe2.page/poe2_endgame_guide.html*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/poe2_crafting_codex.html",
+      "pattern": "poe2.page/poe2_crafting_codex.html*",
       "zone_name": "poe2.page"
     },
     {
@@ -50,59 +50,59 @@
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/og-image.png",
+      "pattern": "poe2.page/og-image.png*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/assets/base.css",
+      "pattern": "poe2.page/assets/base.css*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/assets/checklist.css",
+      "pattern": "poe2.page/assets/checklist.css*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/assets/crafting.css",
+      "pattern": "poe2.page/assets/crafting.css*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/assets/endgame.css",
+      "pattern": "poe2.page/assets/endgame.css*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/assets/guide-content.css",
+      "pattern": "poe2.page/assets/guide-content.css*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/assets/leveling-hub.css",
+      "pattern": "poe2.page/assets/leveling-hub.css*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/assets/support-widget.css",
+      "pattern": "poe2.page/assets/support-widget.css*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/assets/analytics.js",
+      "pattern": "poe2.page/assets/analytics.js*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/assets/crafting-navigation.js",
+      "pattern": "poe2.page/assets/crafting-navigation.js*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/assets/guide-config.js",
+      "pattern": "poe2.page/assets/guide-config.js*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/assets/progress.js",
+      "pattern": "poe2.page/assets/progress.js*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/assets/theme-init.js",
+      "pattern": "poe2.page/assets/theme-init.js*",
       "zone_name": "poe2.page"
     },
     {
-      "pattern": "poe2.page/assets/theme.js",
+      "pattern": "poe2.page/assets/theme.js*",
       "zone_name": "poe2.page"
     }
   ],
@@ -116,35 +116,35 @@
       },
       "routes": [
         {
-          "pattern": "preview.poe2.page/poe2_leveling_guide.html",
+          "pattern": "preview.poe2.page/poe2_leveling_guide.html*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/poe2_act1_guide.html",
+          "pattern": "preview.poe2.page/poe2_act1_guide.html*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/poe2_act2_guide.html",
+          "pattern": "preview.poe2.page/poe2_act2_guide.html*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/poe2_act3_guide.html",
+          "pattern": "preview.poe2.page/poe2_act3_guide.html*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/poe2_act4_guide.html",
+          "pattern": "preview.poe2.page/poe2_act4_guide.html*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/poe2_interludes_guide.html",
+          "pattern": "preview.poe2.page/poe2_interludes_guide.html*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/poe2_endgame_guide.html",
+          "pattern": "preview.poe2.page/poe2_endgame_guide.html*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/poe2_crafting_codex.html",
+          "pattern": "preview.poe2.page/poe2_crafting_codex.html*",
           "zone_name": "poe2.page"
         },
         {
@@ -152,59 +152,59 @@
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/og-image.png",
+          "pattern": "preview.poe2.page/og-image.png*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/assets/base.css",
+          "pattern": "preview.poe2.page/assets/base.css*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/assets/checklist.css",
+          "pattern": "preview.poe2.page/assets/checklist.css*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/assets/crafting.css",
+          "pattern": "preview.poe2.page/assets/crafting.css*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/assets/endgame.css",
+          "pattern": "preview.poe2.page/assets/endgame.css*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/assets/guide-content.css",
+          "pattern": "preview.poe2.page/assets/guide-content.css*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/assets/leveling-hub.css",
+          "pattern": "preview.poe2.page/assets/leveling-hub.css*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/assets/support-widget.css",
+          "pattern": "preview.poe2.page/assets/support-widget.css*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/assets/analytics.js",
+          "pattern": "preview.poe2.page/assets/analytics.js*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/assets/crafting-navigation.js",
+          "pattern": "preview.poe2.page/assets/crafting-navigation.js*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/assets/guide-config.js",
+          "pattern": "preview.poe2.page/assets/guide-config.js*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/assets/progress.js",
+          "pattern": "preview.poe2.page/assets/progress.js*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/assets/theme-init.js",
+          "pattern": "preview.poe2.page/assets/theme-init.js*",
           "zone_name": "poe2.page"
         },
         {
-          "pattern": "preview.poe2.page/assets/theme.js",
+          "pattern": "preview.poe2.page/assets/theme.js*",
           "zone_name": "poe2.page"
         }
       ]
