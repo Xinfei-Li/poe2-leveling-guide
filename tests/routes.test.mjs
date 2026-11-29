@@ -3,32 +3,16 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import worker from '../worker.ts';
 
-test('guide preview environment isolates headers, robots.txt and wrangler.json routes', async () => {
-  const env = {
-    APP_ENV: 'preview',
-    ASSETS: { fetch: async (req) => new Response(new URL(req.url).pathname) },
-  };
-  const page = await worker.fetch(new Request('https://preview.poe2.page/poe2_leveling_guide.html'), env);
-  assert.equal(page.status, 200);
-  assert.equal(page.headers.get('x-robots-tag'), 'noindex, nofollow');
-  assert.equal(page.headers.get('x-poe2-environment'), 'preview');
-
-  const robots = await worker.fetch(new Request('https://preview.poe2.page/robots.txt'), env);
-  assert.equal(await robots.text(), 'User-agent: *\nDisallow: /\n');
-
+test('guide wrangler.json uses production routes with trailing wildcards and no preview environment', async () => {
   const cfg = JSON.parse(readFileSync(new URL('../wrangler.json', import.meta.url), 'utf8'));
   assert.equal(cfg.preview_urls, false);
-  assert.ok(cfg.env?.preview, 'env.preview must exist');
-  assert.notEqual(cfg.env.preview.name, cfg.name);
-  assert.equal(cfg.env.preview.vars.APP_ENV, 'preview');
-  assert.equal(cfg.env.preview.routes.length, cfg.routes.length);
-  for (const list of [cfg.routes, cfg.env.preview.routes]) {
-    for (const r of list) {
-      assert.ok(r.pattern.endsWith('*'), `route must end with * to match query strings: ${r.pattern}`);
-      assert.ok(!r.pattern.includes('?'), `route must not contain ?: ${r.pattern}`);
-    }
+  assert.equal(cfg.env?.preview, undefined);
+  assert.ok(cfg.routes.length > 0);
+  for (const r of cfg.routes) {
+    assert.ok(r.pattern.endsWith('*'), `route must end with * to match query strings: ${r.pattern}`);
+    assert.ok(!r.pattern.includes('?'), `route must not contain ?: ${r.pattern}`);
+    assert.ok(r.pattern.startsWith('poe2.page/'), `route must target poe2.page: ${r.pattern}`);
   }
-  assert.ok(cfg.env.preview.routes.every((r) => r.pattern.startsWith('preview.poe2.page/')));
 });
 
 test('guide worker serves allowlisted HTML/CSS/JS/img with and without query strings and rejects similar-prefix illegal paths', async () => {
