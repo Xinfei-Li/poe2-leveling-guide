@@ -1,6 +1,7 @@
 {
   "name": "poe2-leveling-guide",
   "main": "worker.ts",
+  "account_id": "8f8884351186774d7d094a56599a91e8",
   "compatibility_date": "2026-09-17",
   "workers_dev": true,
   "assets": {
@@ -9,5 +10,99 @@
     "run_worker_first": true,
     "html_handling": "none",
     "not_found_handling": "none"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "poe2.page/poe2_leveling_guide.html",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/poe2_act1_guide.html",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/poe2_act2_guide.html",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/poe2_act3_guide.html",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/poe2_act4_guide.html",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/poe2_interludes_guide.html",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/poe2_endgame_guide.html",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/poe2_crafting_codex.html",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/img/*",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/og-image.png",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/assets/base.css",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/assets/checklist.css",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/assets/crafting.css",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/assets/endgame.css",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/assets/guide-content.css",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/assets/leveling-hub.css",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/assets/support-widget.css",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/assets/analytics.js",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/assets/crafting-navigation.js",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/assets/guide-config.js",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/assets/progress.js",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/assets/theme-init.js",
+      "zone_name": "poe2.page"
+    },
+    {
+      "pattern": "poe2.page/assets/theme.js",
+      "zone_name": "poe2.page"
+    }
+  ]
 }
